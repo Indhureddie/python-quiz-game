@@ -1,20 +1,47 @@
-# Python Quiz Game
+# Python Quiz Game 🎯
 
 A simple command-line quiz game built using Python.
 
 ## About the Project
 
-This project is a beginner-friendly quiz application where users answer multiple-choice questions and receive their final score.
+Python Quiz Game is a beginner-friendly application where users answer multiple-choice questions and receive their final score.
+
+This project demonstrates Python programming concepts such as:
+- Functions
+- Classes and Objects
+- User Input Handling
+- Conditional Statements
+- Score Calculation
 
 ## Features
 
 - Multiple-choice questions
 - Instant answer validation
 - Score calculation
-- User-friendly command-line interface
+- Interactive command-line interface
 
 ## Technologies Used
 
 - Python 3
 
 ## Project Structure
+
+python-quiz-game/
+│
+├── quiz_game.py
+├── requirements.txt
+├── README.md
+├── LICENSE
+└── screenshots/
+└── game_output.png
+
+
+## How to Run
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Indhureddie/python-quiz-game.git
+
+
+
