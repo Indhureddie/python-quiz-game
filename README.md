@@ -26,6 +26,7 @@ This project demonstrates Python programming concepts such as:
 
 ## Project Structure
 
+```text
 python-quiz-game/
 │
 ├── quiz_game.py
@@ -33,8 +34,8 @@ python-quiz-game/
 ├── README.md
 ├── LICENSE
 └── screenshots/
-└── game_output.png
-
+    └── game_output.png
+```
 
 ## How to Run
 
@@ -42,6 +43,21 @@ Clone the repository:
 
 ```bash
 git clone https://github.com/Indhureddie/python-quiz-game.git
+```
 
+Run the program:
 
+```bash
+python quiz_game.py
+```
 
+## Output Screenshot
+
+![Quiz Output](screenshots/game_output.png)
+
+## Future Improvements
+
+- Add more quiz categories
+- Add difficulty levels
+- Store user scores
+- Create a graphical interface
